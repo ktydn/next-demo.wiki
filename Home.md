@@ -1,0 +1,1 @@
+Google Photo API : https://console.cloud.google.com/apis/credentials?project=tidy-scholar-419414
